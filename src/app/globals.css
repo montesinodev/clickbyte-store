@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+/* Variables base */
+:root {
+  --background: #ffffff;
+  --foreground: #0f172a; /* slate-900 */
+}
+
+/* Dark mode */
+.dark {
+  --background: #07091A;
+  --foreground: #ffffff;
+}
+
+/* Aplicar variables al body */
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
+html,
+body {
+  min-height: 100%;
+}
+
+/* Light */
+body {
+  background: #ffffff;
+  color: #0f172a;
+}
+
+/* Dark */
+.dark body {
+  background: #07091A;
+  color: #ffffff;
+}
+
+
+
+
