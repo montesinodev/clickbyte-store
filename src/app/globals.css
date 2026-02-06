@@ -1,18 +1,17 @@
 @import "tailwindcss";
 
-/* Variables base */
+/* Theme tokens */
 :root {
   --background: #ffffff;
   --foreground: #0f172a; /* slate-900 */
 }
 
-/* Dark mode */
+/* Dark mode overrides (next-themes adds .dark to <html>) */
 .dark {
-  --background: #07091A;
+  --background: #07091a;
   --foreground: #ffffff;
 }
 
-/* Aplicar variables al body */
 html,
 body {
   min-height: 100%;
@@ -22,23 +21,3 @@ body {
   background-color: var(--background);
   color: var(--foreground);
 }
-html,
-body {
-  min-height: 100%;
-}
-
-/* Light */
-body {
-  background: #ffffff;
-  color: #0f172a;
-}
-
-/* Dark */
-.dark body {
-  background: #07091A;
-  color: #ffffff;
-}
-
-
-
-
